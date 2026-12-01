@@ -141,13 +141,15 @@ Computer Science Student | Specialized in AI, Data Science & Full-Stack Developm
   <img src="https://cdn.simpleicons.org/burpsuite/FF6633" height="50" alt="Burp Suite" />
 </a> -->
 
+<a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer">
+  <img src="https://skillicons.dev/icons?i=docker" height="50" alt="Docker" />
+</a>
+
 <a href="https://laragon.org/" target="_blank" rel="noopener noreferrer">
   <img src="https://cdn.simpleicons.org/laragon/0E83CD" height="50" alt="Laragon" />
 </a>
 
-<a href="https://docker.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://simpleicons.org/icons?i=docker" height="50" alt="Docker" />
-</a>
+
 
 
 
