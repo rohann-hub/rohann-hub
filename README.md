@@ -145,6 +145,10 @@ Computer Science Student | Specialized in AI, Data Science & Full-Stack Developm
   <img src="https://cdn.simpleicons.org/laragon/0E83CD" height="50" alt="Laragon" />
 </a>
 
+<a href="https://docker.org/" target="_blank" rel="noopener noreferrer">
+  <img src="https://simpleicons.org/icons?i=docker" height="50" alt="Docker" />
+</a>
+
 
 
 
