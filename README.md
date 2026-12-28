@@ -185,8 +185,9 @@ Computer Science Student | Specialized in AI, Data Science & Full-Stack Developm
   />
 </a>
 
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rohann-hub&show_icons=true&hide_border=true&bg_color=F3F2EE&title_color=141414&icon_color=FF4500&text_color=262626&ring_color=007BFF" alt="rohann-hub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=rohann-hub&show_icons=true&hide_border=true&count_private=true&bg_color=F3F2EE&title_color=141414&icon_color=FF4500&text_color=262626&ring_color=007BFF&v=4" alt="rohann-hub Stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=rohann-hub&hide_border=true&background=F3F2EE&stroke=E5E5E5&ring=2563EB&fire=FF4500&currStreakNum=141414&sideNums=141414&currStreakLabel=FF4500&sideLabels=525252&dates=737373" alt="rohann-hub Streak" />
 </p>
+
+
